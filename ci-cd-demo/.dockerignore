@@ -1,0 +1,11 @@
+# Ignore the following files and directories when building the Docker image
+*.pyc
+__pycache__/
+.env
+.git
+.gitignore
+.dockerignore
+docker-compose.yml
+Makefile
+README.md
+src/tests/

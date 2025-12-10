@@ -1,0 +1,14 @@
+{
+  "name": "ci-cd-demo",
+  "version": "1.0.0",
+  "description": "A demo project for CI/CD pipelines using Docker and GitHub Container Registry.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "author": "<your-github-username>",
+  "license": "MIT"
+}
